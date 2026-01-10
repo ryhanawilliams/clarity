@@ -1,4 +1,4 @@
-// File: C:\Users\owner\Documents\GitHub\clarity\app\layout.tsx
+// File: C:\Users\owner\.cursor\extensions\clarity\app\layout.tsx
 import * as entry from '../../../app/layout.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 
